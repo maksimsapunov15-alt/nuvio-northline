@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О компании — Northline</title>
+<meta name="description" content="История и принципы работы инженерно-консалтинговой компании Northline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f2542'/%3E%3Cpath d='M8 22V10h4l8 8V10h4v12h-4l-8-8v8z' fill='%23b08d57'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">N</span>
+      NORTHLINE
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html" class="active">О компании</a>
+      <a href="services.html">Услуги</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <a href="contact.html"><button class="btn-brass">Обсудить проект</button></a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Главная</a> / О компании</div>
+    <div class="kicker">О компании</div>
+    <h1>Инженерная экспертиза, проверенная временем</h1>
+    <p>Northline основана в 2013 году как небольшая проектная группа — сегодня это команда из 40+ инженеров, сопровождающая проекты по всей стране.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Принципы работы</div>
+      <h2>На чём строится наша работа</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-item"><div class="vnum">01</div><h3>Надёжность</h3><p>Каждый проект проходит независимую техническую проверку перед сдачей.</p></div>
+      <div class="value-item"><div class="vnum">02</div><h3>Технологичность</h3><p>BIM-моделирование и современные инструменты расчётов на каждом этапе.</p></div>
+      <div class="value-item"><div class="vnum">03</div><h3>Прозрачность</h3><p>Заказчик получает доступ к статусу проекта в любой момент времени.</p></div>
+      <div class="value-item"><div class="vnum">04</div><h3>Ответственность</h3><p>Мы остаёмся на связи и после ввода объекта в эксплуатацию.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">История</div>
+      <h2>Ключевые этапы</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="year">2013</div>
+        <h3>Основание компании</h3>
+        <p>Northline начинает с небольших проектов технического аудита для промышленных предприятий региона.</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2017</div>
+        <h3>Первый федеральный проект</h3>
+        <p>Команда вырастает до 15 человек и берёт в работу первый проект федерального масштаба.</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2021</div>
+        <h3>100-й реализованный проект</h3>
+        <p>Открыто собственное направление авторского надзора и сопровождения строительства.</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2024</div>
+        <h3>Выход в новые регионы</h3>
+        <p>География проектов расширяется до 30 регионов, команда — до 40+ специалистов.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap inner">
+    <div>
+      <h2>Хотите узнать больше о команде?</h2>
+      <p>Расскажем подробнее о подходе и покажем примеры завершённых проектов.</p>
+    </div>
+    <a class="btn btn-primary" href="contact.html">Связаться с нами</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>NORTHLINE</h4>
+      <p>Инженерно-консалтинговая компания. Демо-проект, подготовлен как пример работы студии.</p>
+    </div>
+    <div>
+      <h4>Навигация</h4>
+      <ul>
+        <li><a href="about.html">О компании</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="mailto:hello@northline.demo">hello@northline.demo</a></li>
+        <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© <span id="year"></span> Northline · демо-проект</span>
+    <a href="https://getnuvio.online" target="_blank" rel="noopener">Сделано в Nuvio Studio →</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
